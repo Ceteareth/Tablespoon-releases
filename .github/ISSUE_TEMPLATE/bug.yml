@@ -1,0 +1,49 @@
+name: Bug
+description: Something in Tablespoon does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Remove server names, logins, passwords, connection strings and private data from anything you paste here. This page is public."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. ...
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: Tablespoon version
+      description: From the file you downloaded, or Settings > Apps on Windows.
+      placeholder: "0.4.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How you run it
+      options:
+        - Windows setup (installed)
+        - Windows portable exe
+        - Linux AppImage
+        - Linux deb
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "Windows 11 24H2"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or error text
